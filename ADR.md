@@ -1,7 +1,5 @@
 # Architecture Decision Record: Personal Portfolio Infrastructure
 
-**Status:** Accepted
-**Date:** 2026-06-21
 
 ## Context
 
